@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: ./backend
+    env_file: ./backend/.env
+    environment:
+      DATA_DIR: /data
+      # Keep the embedding model on the volume so it isn't re-downloaded per container.
+      FASTEMBED_CACHE_PATH: /data/fastembed
+    volumes:
+      - ragdata:/data
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  ragdata:

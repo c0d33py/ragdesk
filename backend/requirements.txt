@@ -1,0 +1,18 @@
+fastapi==0.166.0
+uvicorn[standard]==0.54.0
+python-multipart==0.0.32
+pydantic-settings==2.16.4
+langchain-core==1.9.2
+langchain-openai==1.8.8
+langchain-anthropic==1.9.0
+fastembed==0.9.1
+langchain-community==0.4.2
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+pypdf==6.17.0
+
+# tests
+pytest
+httpx
+reportlab
